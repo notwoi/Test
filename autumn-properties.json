@@ -1,0 +1,11 @@
+{
+    "bootstrapper": {
+        "ibconnection": "/FC:\\nivanchenko\\repos\\github\\bootstrapper\\tests\\features\\ib",
+        "v8version": "8.3.25",
+        "dbuser": "Админ",
+        "dbpwd": "",
+        "ibcmd": false,
+        "bslls": "C:\\nivanchenko\\app\\bsl-language-server\\bsl-language-server.exe",
+        "monaco": false
+    }
+}
